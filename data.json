@@ -3,7 +3,7 @@
   "team": "Milan",
   "teamId": 8564,
   "season": "2026/2027",
-  "collected": "2026-11-28",
+  "collected": "2026-11-29",
   "coach": "Ruben Amorim",
   "primary": "55",
   "minMinutesRadar": 300,
@@ -42,25 +42,25 @@
     {
      "pos": 1,
      "team": "Lazio",
-     "p": 12,
+     "p": 13,
+     "gd": 20,
+     "pts": 35,
+     "me": false
+    },
+    {
+     "pos": 2,
+     "team": "Inter",
+     "p": 13,
      "gd": 19,
      "pts": 32,
      "me": false
     },
     {
-     "pos": 2,
+     "pos": 3,
      "team": "Roma",
      "p": 12,
      "gd": 25,
      "pts": 30,
-     "me": false
-    },
-    {
-     "pos": 3,
-     "team": "Inter",
-     "p": 12,
-     "gd": 15,
-     "pts": 29,
      "me": false
     },
     {
@@ -83,7 +83,7 @@
      "pos": 6,
      "team": "Frosinone",
      "p": 13,
-     "gd": 7,
+     "gd": 8,
      "pts": 23,
      "me": false
     }
@@ -96,7 +96,7 @@
     },
     "xga": {
      "v": 15.3,
-     "rank": 6,
+     "rank": 5,
      "matches": 12
     },
     "possession": {
@@ -106,7 +106,7 @@
     },
     "cleanSheets": {
      "v": 3,
-     "rank": 8,
+     "rank": 9,
      "matches": 12
     }
    },
@@ -336,7 +336,7 @@
    "done": true,
    "gf": 2,
    "ga": 0,
-   "oppPos": 19,
+   "oppPos": 20,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 2
@@ -471,7 +471,7 @@
    "done": true,
    "gf": 2,
    "ga": 0,
-   "oppPos": 20,
+   "oppPos": 17,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 8
@@ -486,7 +486,7 @@
    "done": true,
    "gf": 2,
    "ga": 4,
-   "oppPos": 8,
+   "oppPos": 9,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 9
@@ -501,7 +501,7 @@
    "done": true,
    "gf": 3,
    "ga": 1,
-   "oppPos": 3,
+   "oppPos": 2,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 10
@@ -591,7 +591,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 17,
+   "oppPos": 19,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 14
@@ -620,7 +620,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 9,
+   "oppPos": 8,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 15
@@ -680,7 +680,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 2,
+   "oppPos": 3,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 19
@@ -782,7 +782,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 8,
+   "oppPos": 9,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 23
@@ -797,7 +797,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 3,
+   "oppPos": 2,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 24
@@ -917,7 +917,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 9,
+   "oppPos": 8,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 32
@@ -962,7 +962,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 17,
+   "oppPos": 19,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 35
@@ -977,7 +977,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 2,
+   "oppPos": 3,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 36
@@ -992,7 +992,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 19,
+   "oppPos": 20,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 37
@@ -1007,7 +1007,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 20,
+   "oppPos": 17,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 38
@@ -9697,7 +9697,7 @@
     "name": "Davide Bartesaghi",
     "type": "injury",
     "reason": "Tendon injury",
-    "back": "Doubtful"
+    "back": "Mid December 2026"
    },
    {
     "id": 31097,
@@ -9819,7 +9819,7 @@
   },
   "CB": {
    "label": "Centre-backs",
-   "n": 74
+   "n": 75
   },
   "FB": {
    "label": "Full-backs and wing-backs",
@@ -9827,15 +9827,15 @@
   },
   "CM": {
    "label": "Central midfielders",
-   "n": 76
+   "n": 78
   },
   "AM": {
    "label": "Attacking midfielders and wingers",
-   "n": 51
+   "n": 49
   },
   "ST": {
    "label": "Strikers",
-   "n": 37
+   "n": 38
   }
  },
  "players": [
@@ -9849,12 +9849,12 @@
    "roles": "GK",
    "grp": "GK",
    "pct": [
-    35,
+    40,
     78,
     75,
-    73,
+    63,
     57,
-    73
+    78
    ],
    "heat": {
     "55": {
@@ -10055,13 +10055,13 @@
    "grp": "CB",
    "pct": [
     35,
-    55,
-    30,
-    14,
-    17,
+    54,
+    31,
+    15,
+    18,
     93,
     39,
-    71
+    70
    ],
    "heat": {
     "55": {
@@ -10144,13 +10144,13 @@
    "grp": "CB",
    "pct": [
     35,
-    71,
+    69,
+    74,
     73,
-    71,
-    32,
-    71,
-    80,
-    21
+    33,
+    69,
+    81,
+    19
    ],
    "heat": {
     "55": {
@@ -10235,13 +10235,13 @@
    "grp": "CB",
    "pct": [
     78,
-    68,
-    17,
-    60,
-    82,
+    67,
+    15,
+    59,
+    83,
     64,
     82,
-    40
+    39
    ],
    "heat": {
     "55": {
@@ -10328,11 +10328,11 @@
     35,
     5,
     5,
-    52,
-    44,
+    53,
+    45,
     null,
-    5,
-    5
+    4,
+    4
    ],
    "heat": {
     "55": {
@@ -10667,12 +10667,12 @@
    "pct": [
     32,
     99,
-    50,
+    46,
     83,
     77,
     9,
-    95,
-    26
+    97,
+    21
    ],
    "heat": {
     "55": {
@@ -10756,8 +10756,8 @@
    "pct": [
     32,
     60,
-    77,
-    11,
+    80,
+    15,
     13,
     91,
     64,
@@ -10930,13 +10930,13 @@
    "grp": "CM",
    "pct": [
     24,
-    27,
-    5,
-    15,
+    26,
+    4,
+    16,
     3,
-    83,
-    11,
-    47
+    82,
+    13,
+    46
    ],
    "heat": {
     "55": {
@@ -11018,13 +11018,13 @@
    "roles": "CM / DM / AM",
    "grp": "CM",
    "pct": [
-    95,
-    80,
-    68,
+    96,
+    81,
+    67,
     76,
-    72,
-    46,
-    40,
+    71,
+    47,
+    39,
     15
    ],
    "heat": {
@@ -11110,9 +11110,9 @@
     24,
     1,
     3,
-    56,
+    54,
     57,
-    85,
+    84,
     24,
     88
    ],
@@ -11200,14 +11200,14 @@
    "roles": "CM / DM",
    "grp": "CM",
    "pct": [
-    85,
-    77,
-    61,
-    28,
+    84,
+    79,
+    60,
+    25,
     43,
-    92,
-    6,
-    11
+    91,
+    8,
+    8
    ],
    "heat": {
     "55": {
@@ -11405,13 +11405,13 @@
    "grp": "AM",
    "pct": [
     97,
-    44,
-    34,
-    68,
-    21,
+    42,
+    30,
+    66,
+    17,
     60,
-    52,
-    74
+    48,
+    72
    ],
    "heat": {
     "55": {
@@ -11495,12 +11495,12 @@
    "pct": [
     99,
     99,
-    66,
-    15,
+    62,
+    13,
+    5,
+    69,
     7,
-    70,
-    7,
-    25
+    23
    ],
    "heat": {
     "55": {
@@ -11582,14 +11582,14 @@
    "roles": "LW / RWB / RM / RW",
    "grp": "AM",
    "pct": [
-    14,
+    12,
     13,
-    13,
-    70,
+    11,
     68,
-    29,
-    50,
-    68
+    70,
+    26,
+    46,
+    64
    ],
    "heat": {
     "55": {
@@ -11838,14 +11838,14 @@
    "roles": "ST",
    "grp": "ST",
    "pct": [
-    31,
-    61,
+    33,
+    59,
     41,
-    39,
-    7,
-    47,
-    69,
-    58
+    41,
+    9,
+    49,
+    70,
+    57
    ],
    "heat": {
     "55": {
@@ -11928,13 +11928,13 @@
    "grp": "ST",
    "pct": [
     80,
-    53,
-    15,
-    96,
+    51,
+    16,
+    99,
     88,
     99,
-    77,
-    61
+    80,
+    62
    ],
    "heat": {
     "55": {
