@@ -3,7 +3,7 @@
   "team": "Milan",
   "teamId": 8564,
   "season": "2026/2027",
-  "collected": "2026-11-29",
+  "collected": "2026-11-30",
   "coach": "Ruben Amorim",
   "primary": "55",
   "minMinutesRadar": 300,
@@ -29,7 +29,7 @@
    "d": 3,
    "l": 1,
    "table": {
-    "pos": 4,
+    "pos": 5,
     "played": 12,
     "w": 8,
     "d": 3,
@@ -40,15 +40,15 @@
    },
    "top": [
     {
-     "pos": 1,
-     "team": "Lazio",
+     "pos": 2,
+     "team": "Roma",
      "p": 13,
-     "gd": 20,
-     "pts": 35,
+     "gd": 29,
+     "pts": 33,
      "me": false
     },
     {
-     "pos": 2,
+     "pos": 3,
      "team": "Inter",
      "p": 13,
      "gd": 19,
@@ -56,28 +56,20 @@
      "me": false
     },
     {
-     "pos": 3,
-     "team": "Roma",
-     "p": 12,
-     "gd": 25,
-     "pts": 30,
+     "pos": 4,
+     "team": "Como",
+     "p": 13,
+     "gd": 13,
+     "pts": 29,
      "me": false
     },
     {
-     "pos": 4,
+     "pos": 5,
      "team": "Milan",
      "p": 12,
      "gd": 14,
      "pts": 27,
      "me": true
-    },
-    {
-     "pos": 5,
-     "team": "Como",
-     "p": 12,
-     "gd": 10,
-     "pts": 26,
-     "me": false
     },
     {
      "pos": 6,
@@ -86,28 +78,36 @@
      "gd": 8,
      "pts": 23,
      "me": false
+    },
+    {
+     "pos": 7,
+     "team": "Juventus",
+     "p": 13,
+     "gd": 4,
+     "pts": 21,
+     "me": false
     }
    ],
    "team": {
     "xg": {
      "v": 21.1,
-     "rank": 5,
-     "matches": 12
+     "rank": 6,
+     "matches": 13
     },
     "xga": {
      "v": 15.3,
-     "rank": 5,
-     "matches": 12
+     "rank": 3,
+     "matches": 13
     },
     "possession": {
      "v": 58.6,
      "rank": 3,
-     "matches": 12
+     "matches": 13
     },
     "cleanSheets": {
      "v": 3,
      "rank": 9,
-     "matches": 12
+     "matches": 13
     }
    },
    "hasStats": true,
@@ -441,7 +441,7 @@
    "done": true,
    "gf": 3,
    "ga": 2,
-   "oppPos": 12,
+   "oppPos": 10,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 7
@@ -501,7 +501,7 @@
    "done": true,
    "gf": 3,
    "ga": 1,
-   "oppPos": 2,
+   "oppPos": 3,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 10
@@ -531,7 +531,7 @@
    "done": true,
    "gf": 2,
    "ga": 1,
-   "oppPos": 10,
+   "oppPos": 11,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 11
@@ -576,7 +576,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 11,
+   "oppPos": 12,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 13
@@ -635,7 +635,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 5,
+   "oppPos": 4,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 16
@@ -680,7 +680,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 3,
+   "oppPos": 2,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 19
@@ -797,7 +797,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 2,
+   "oppPos": 3,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 24
@@ -812,7 +812,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 10,
+   "oppPos": 11,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 25
@@ -827,7 +827,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 5,
+   "oppPos": 4,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 26
@@ -842,7 +842,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 11,
+   "oppPos": 12,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 27
@@ -872,7 +872,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 12,
+   "oppPos": 10,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 29
@@ -977,7 +977,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 3,
+   "oppPos": 2,
    "oppOf": 20,
    "oppTbl": "55",
    "round": 36
@@ -9665,18 +9665,11 @@
   "matchId": 5749761,
   "list": [
    {
-    "id": 1699701,
-    "name": "Nirash Perera",
-    "type": "suspension",
-    "reason": "Suspended",
-    "back": "Early December 2026"
-   },
-   {
     "id": 281762,
     "name": "Pietro Terracciano",
     "type": "injury",
     "reason": "Shoulder injury",
-    "back": "Early December 2026"
+    "back": "Mid December 2026"
    },
    {
     "id": 844996,
@@ -9684,6 +9677,13 @@
     "type": "injury",
     "reason": "Tendon injury",
     "back": "Early January 2027"
+   },
+   {
+    "id": 1048023,
+    "name": "Strahinja Pavlović",
+    "type": "injury",
+    "reason": "Stomach injury",
+    "back": "About 1-2 weeks"
    },
    {
     "id": 921341,
@@ -9711,7 +9711,7 @@
     "name": "Ruben Loftus-Cheek",
     "type": "injury",
     "reason": "Thigh injury",
-    "back": "Early December 2026"
+    "back": "Mid December 2026"
    },
    {
     "id": 688300,
@@ -9815,7 +9815,7 @@
  "groups": {
   "GK": {
    "label": "Goalkeepers",
-   "n": 20
+   "n": 21
   },
   "CB": {
    "label": "Centre-backs",
@@ -9823,11 +9823,11 @@
   },
   "FB": {
    "label": "Full-backs and wing-backs",
-   "n": 49
+   "n": 50
   },
   "CM": {
    "label": "Central midfielders",
-   "n": 78
+   "n": 80
   },
   "AM": {
    "label": "Attacking midfielders and wingers",
@@ -9849,12 +9849,12 @@
    "roles": "GK",
    "grp": "GK",
    "pct": [
-    40,
-    78,
-    75,
-    63,
-    57,
-    78
+    43,
+    74,
+    74,
+    60,
+    55,
+    69
    ],
    "heat": {
     "55": {
@@ -10055,12 +10055,12 @@
    "grp": "CB",
    "pct": [
     35,
-    54,
-    31,
+    55,
+    33,
     15,
     18,
-    93,
-    39,
+    95,
+    41,
     70
    ],
    "heat": {
@@ -10144,13 +10144,13 @@
    "grp": "CB",
    "pct": [
     35,
-    69,
-    74,
+    71,
+    72,
     73,
     33,
-    69,
+    67,
     81,
-    19
+    17
    ],
    "heat": {
     "55": {
@@ -10234,12 +10234,12 @@
    "roles": "CB / RB",
    "grp": "CB",
    "pct": [
-    78,
-    67,
+    79,
+    66,
     15,
-    59,
-    83,
-    64,
+    65,
+    81,
+    62,
     82,
     39
    ],
@@ -10328,7 +10328,7 @@
     35,
     5,
     5,
-    53,
+    55,
     45,
     null,
     4,
@@ -10668,11 +10668,11 @@
     32,
     99,
     46,
-    83,
+    81,
     77,
     9,
     97,
-    21
+    23
    ],
    "heat": {
     "55": {
@@ -10755,12 +10755,12 @@
    "grp": "FB",
    "pct": [
     32,
-    60,
+    61,
     80,
+    17,
     15,
-    13,
-    91,
-    64,
+    89,
+    60,
     97
    ],
    "heat": {
@@ -10931,10 +10931,10 @@
    "pct": [
     24,
     26,
-    4,
-    16,
     3,
-    82,
+    16,
+    4,
+    81,
     13,
     46
    ],
@@ -11018,14 +11018,14 @@
    "roles": "CM / DM / AM",
    "grp": "CM",
    "pct": [
-    96,
+    97,
     81,
-    67,
-    76,
-    71,
-    47,
+    68,
+    77,
+    73,
+    48,
     39,
-    15
+    12
    ],
    "heat": {
     "55": {
@@ -11109,12 +11109,12 @@
    "pct": [
     24,
     1,
-    3,
-    54,
+    2,
     57,
-    84,
-    24,
-    88
+    57,
+    83,
+    25,
+    87
    ],
    "heat": {
     "55": {
@@ -11201,13 +11201,13 @@
    "grp": "CM",
    "pct": [
     84,
-    79,
-    60,
-    25,
-    43,
-    91,
-    8,
-    8
+    77,
+    62,
+    24,
+    44,
+    89,
+    7,
+    4
    ],
    "heat": {
     "55": {
@@ -11405,10 +11405,10 @@
    "grp": "AM",
    "pct": [
     97,
-    42,
-    30,
-    66,
-    17,
+    44,
+    29,
+    68,
+    15,
     60,
     48,
     72
@@ -11495,10 +11495,10 @@
    "pct": [
     99,
     99,
-    62,
+    64,
     13,
     5,
-    69,
+    71,
     7,
     23
    ],
@@ -11583,13 +11583,13 @@
    "grp": "AM",
    "pct": [
     12,
-    13,
-    11,
-    68,
+    15,
+    10,
     70,
-    26,
+    70,
+    30,
     46,
-    64
+    66
    ],
    "heat": {
     "55": {
@@ -11840,11 +11840,11 @@
    "pct": [
     33,
     59,
-    41,
-    41,
-    9,
+    42,
+    38,
+    11,
     49,
-    70,
+    72,
     57
    ],
    "heat": {
@@ -11927,11 +11927,11 @@
    "roles": "ST / LW / AM",
    "grp": "ST",
    "pct": [
-    80,
-    51,
+    83,
+    54,
     16,
     99,
-    88,
+    86,
     99,
     80,
     62
