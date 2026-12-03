@@ -3,7 +3,7 @@
   "team": "Milan",
   "teamId": 8564,
   "season": "2026/2027",
-  "collected": "2026-12-02",
+  "collected": "2026-12-03",
   "coach": "Ruben Amorim",
   "primary": "55",
   "minMinutesRadar": 300,
@@ -9564,7 +9564,7 @@
     "name": "Strahinja Pavlović",
     "type": "injury",
     "reason": "Stomach injury",
-    "back": "About 1-2 weeks"
+    "back": "Doubtful"
    },
    {
     "id": 844996,
@@ -9578,14 +9578,14 @@
     "name": "Ruben Loftus-Cheek",
     "type": "injury",
     "reason": "Thigh injury",
-    "back": "Mid December 2026"
+    "back": "Back in training"
    },
    {
     "id": 31097,
     "name": "Luka Modrić",
     "type": "injury",
     "reason": "Thigh injury",
-    "back": "About 1-2 weeks"
+    "back": "Doubtful"
    },
    {
     "id": 688300,
@@ -9599,7 +9599,7 @@
     "name": "Davide Bartesaghi",
     "type": "injury",
     "reason": "Tendon injury",
-    "back": "Mid December 2026"
+    "back": "Back in training"
    },
    {
     "id": 921341,
