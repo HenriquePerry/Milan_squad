@@ -3,7 +3,7 @@
   "team": "Milan",
   "teamId": 8564,
   "season": "2026/2027",
-  "collected": "2026-12-09",
+  "collected": "2026-12-10",
   "coach": "Ruben Amorim",
   "primary": "55",
   "minMinutesRadar": 300,
@@ -117,92 +117,92 @@
   "73": {
    "label": "Europa League",
    "short": "EL",
-   "played": 5,
-   "gf": 8,
+   "played": 6,
+   "gf": 11,
    "ga": 9,
-   "w": 2,
+   "w": 3,
    "d": 0,
    "l": 3,
    "table": {
-    "pos": 20,
-    "played": 5,
-    "w": 2,
+    "pos": 14,
+    "played": 6,
+    "w": 3,
     "d": 0,
     "l": 3,
-    "gf": 8,
+    "gf": 11,
     "ga": 9,
-    "pts": 6
+    "pts": 9
    },
    "top": [
     {
-     "pos": 17,
-     "team": "Dinamo Zagreb",
-     "p": 5,
-     "gd": -1,
-     "pts": 7,
-     "me": false
-    },
-    {
-     "pos": 18,
-     "team": "Salzburg",
-     "p": 5,
-     "gd": -3,
-     "pts": 7,
-     "me": false
-    },
-    {
-     "pos": 19,
-     "team": "Viktoria Plzeň",
-     "p": 5,
+     "pos": 11,
+     "team": "Beşiktaş",
+     "p": 6,
      "gd": 0,
-     "pts": 6,
+     "pts": 10,
      "me": false
     },
     {
-     "pos": 20,
+     "pos": 12,
+     "team": "Salzburg",
+     "p": 6,
+     "gd": -2,
+     "pts": 10,
+     "me": false
+    },
+    {
+     "pos": 13,
+     "team": "Crystal Palace",
+     "p": 6,
+     "gd": 4,
+     "pts": 9,
+     "me": false
+    },
+    {
+     "pos": 14,
      "team": "Milan",
-     "p": 5,
-     "gd": -1,
-     "pts": 6,
+     "p": 6,
+     "gd": 2,
+     "pts": 9,
      "me": true
     },
     {
-     "pos": 21,
-     "team": "OFI Crete",
-     "p": 5,
-     "gd": -1,
-     "pts": 6,
+     "pos": 15,
+     "team": "Anderlecht",
+     "p": 6,
+     "gd": 2,
+     "pts": 9,
      "me": false
     },
     {
-     "pos": 22,
-     "team": "Rennes",
-     "p": 5,
-     "gd": -1,
-     "pts": 6,
+     "pos": 16,
+     "team": "Viktoria Plzeň",
+     "p": 6,
+     "gd": 1,
+     "pts": 9,
      "me": false
     }
    ],
    "team": {
     "xg": {
-     "v": 7.9,
-     "rank": 19,
-     "matches": 5
+     "v": 10.4,
+     "rank": 15,
+     "matches": 6
     },
     "xga": {
-     "v": 9.4,
-     "rank": 27,
-     "matches": 5
+     "v": 9.8,
+     "rank": 21,
+     "matches": 6
     },
     "possession": {
-     "v": 54.7,
-     "rank": 8,
-     "matches": 5
+     "v": 55.2,
+     "rank": 5,
+     "matches": 6
     },
     "cleanSheets": {
-     "v": 1,
-     "rank": 15,
-     "matches": 5
+     "v": 2,
+     "rank": 5,
+     "matches": 6
     }
    },
    "hasStats": true,
@@ -295,7 +295,7 @@
    "done": true,
    "gf": 0,
    "ga": 2,
-   "oppPos": 5,
+   "oppPos": 3,
    "oppOf": 36,
    "oppTbl": "73",
    "round": 1
@@ -340,7 +340,7 @@
    "done": true,
    "gf": 4,
    "ga": 0,
-   "oppPos": 18,
+   "oppPos": 12,
    "oppOf": 36,
    "oppTbl": "73",
    "round": 2
@@ -370,7 +370,7 @@
    "done": true,
    "gf": 0,
    "ga": 3,
-   "oppPos": 1,
+   "oppPos": 4,
    "oppOf": 36,
    "oppTbl": "73",
    "round": 3
@@ -430,7 +430,7 @@
    "done": true,
    "gf": 0,
    "ga": 2,
-   "oppPos": 3,
+   "oppPos": 5,
    "oppOf": 36,
    "oppTbl": "73",
    "round": 4
@@ -515,10 +515,10 @@
    "opp": "Sunderland",
    "oppId": 8472,
    "venue": "H",
-   "done": false,
-   "gf": null,
-   "ga": null,
-   "oppPos": 13,
+   "done": true,
+   "gf": 3,
+   "ga": 0,
+   "oppPos": 22,
    "oppOf": 36,
    "oppTbl": "73"
   },
@@ -630,7 +630,7 @@
    "done": false,
    "gf": null,
    "ga": null,
-   "oppPos": 16,
+   "oppPos": 21,
    "oppOf": 36,
    "oppTbl": "73"
   },
@@ -9550,21 +9550,21 @@
   }
  },
  "unavailable": {
-  "matchId": 6112256,
+  "matchId": 5749787,
   "list": [
    {
     "id": 281762,
     "name": "Pietro Terracciano",
     "type": "injury",
     "reason": "Shoulder injury",
-    "back": "Mid December 2026"
+    "back": "Late December 2026"
    },
    {
     "id": 1106074,
     "name": "Mario Gila",
     "type": "injury",
     "reason": "Knee injury",
-    "back": "About 1-2 weeks"
+    "back": "Doubtful"
    },
    {
     "id": 844996,
@@ -9689,7 +9689,7 @@
    "n": 23
   },
   "phys": {
-   "asOf": "2026-12-05",
+   "asOf": "2026-12-10",
    "n": 24
   }
  },
@@ -9758,10 +9758,10 @@
    },
    "phys": {
     "73": {
-     "km": 15.91,
-     "top": 22.67,
-     "min": 297,
-     "mp": 4
+     "km": 19.14,
+     "top": 22.94,
+     "min": 343,
+     "mp": 5
     }
    },
    "c": {
@@ -9799,8 +9799,8 @@
      ]
     },
     "73": {
-     "mp": 4,
-     "min": 297,
+     "mp": 5,
+     "min": 387,
      "g": 0,
      "pg": 0,
      "a": 0,
@@ -9813,15 +9813,15 @@
      "kp": 0,
      "tk": 1,
      "int": 0,
-     "passPct": 81.3,
-     "accPass90": 26.4,
-     "rating": 6.15,
+     "passPct": 81.2,
+     "accPass90": 28.1,
+     "rating": 6.51,
      "gk": {
-      "saves": 11,
-      "savePct": 68.8,
+      "saves": 15,
+      "savePct": 75,
       "ga": 5,
-      "cs": 1,
-      "prevented": -1.4
+      "cs": 2,
+      "prevented": -0.9
      },
      "inferred": [
       "xg",
@@ -9870,27 +9870,17 @@
      "rc": 0,
      "xg": 0,
      "xa": 0,
-     "sh90": 0,
-     "sh": 0,
+     "sh90": null,
+     "sh": null,
      "kp": 0,
-     "tk": 0,
-     "int": 0,
-     "passPct": 70.4,
-     "accPass90": 30.4,
-     "rating": 6.67,
-     "gk": {
-      "saves": 7,
-      "savePct": 63.6,
-      "ga": 4,
-      "cs": 0,
-      "prevented": 2.3
-     },
+     "tk": null,
+     "int": null,
+     "passPct": null,
+     "accPass90": null,
+     "rating": null,
      "inferred": [
       "xg",
-      "sh",
-      "kp",
-      "tk",
-      "int"
+      "kp"
      ]
     }
    }
@@ -9965,10 +9955,10 @@
    },
    "phys": {
     "73": {
-     "km": 44.32,
+     "km": 50.23,
      "top": 31.96,
-     "min": 413,
-     "mp": 5
+     "min": 459,
+     "mp": 6
     }
    },
    "c": {
@@ -9993,8 +9983,8 @@
      "inferred": []
     },
     "73": {
-     "mp": 5,
-     "min": 413,
+     "mp": 6,
+     "min": 503,
      "g": 0,
      "pg": 0,
      "a": 0,
@@ -10005,11 +9995,11 @@
      "sh90": 0.4,
      "sh": 2,
      "kp": 2,
-     "tk": 7,
-     "int": 8,
-     "passPct": 91.9,
-     "accPass90": 61.7,
-     "rating": 6.66,
+     "tk": 8,
+     "int": 11,
+     "passPct": 92.3,
+     "accPass90": 64.1,
+     "rating": 6.82,
      "inferred": []
     }
    }
@@ -10054,10 +10044,10 @@
    },
    "phys": {
     "73": {
-     "km": 30.03,
-     "top": 32.74,
-     "min": 261,
-     "mp": 3
+     "km": 35.21,
+     "top": 33.57,
+     "min": 306,
+     "mp": 4
     }
    },
    "c": {
@@ -10082,8 +10072,8 @@
      "inferred": []
     },
     "73": {
-     "mp": 3,
-     "min": 261,
+     "mp": 4,
+     "min": 306,
      "g": 0,
      "pg": 0,
      "a": 0,
@@ -10091,14 +10081,14 @@
      "rc": 0,
      "xg": 0.1,
      "xa": 0.1,
-     "sh90": 1,
+     "sh90": 0.9,
      "sh": 3,
      "kp": 0,
      "tk": 5,
-     "int": 2,
-     "passPct": 92.7,
-     "accPass90": 52.4,
-     "rating": 6.69,
+     "int": 4,
+     "passPct": 91.8,
+     "accPass90": 59.1,
+     "rating": 6.65,
      "inferred": [
       "kp"
      ]
@@ -10236,10 +10226,10 @@
    },
    "phys": {
     "73": {
-     "km": 16.2,
+     "km": 17.25,
      "top": 30.46,
-     "min": 145,
-     "mp": 4
+     "min": 146,
+     "mp": 5
     }
    },
    "c": {
@@ -10264,8 +10254,8 @@
      "inferred": []
     },
     "73": {
-     "mp": 4,
-     "min": 145,
+     "mp": 5,
+     "min": 190,
      "g": 0,
      "pg": 0,
      "a": 0,
@@ -10276,11 +10266,11 @@
      "sh90": 0,
      "sh": 0,
      "kp": 0,
-     "tk": 3,
-     "int": 2,
-     "passPct": 89.3,
-     "accPass90": 67,
-     "rating": 6.41,
+     "tk": 5,
+     "int": 3,
+     "passPct": 91.4,
+     "accPass90": 70.1,
+     "rating": 6.47,
      "inferred": [
       "xg",
       "sh",
@@ -10296,7 +10286,7 @@
    "num": 23,
    "dob": "1997-12-19",
    "nat": "England",
-   "roles": "CB",
+   "roles": "CB / RB",
    "grp": "CB",
    "pct": null,
    "heat": {
@@ -10404,10 +10394,10 @@
    },
    "phys": {
     "73": {
-     "km": 21.7,
+     "km": 28.38,
      "top": 33.99,
-     "min": 174,
-     "mp": 4
+     "min": 220,
+     "mp": 5
     }
    },
    "c": {
@@ -10435,8 +10425,8 @@
      ]
     },
     "73": {
-     "mp": 4,
-     "min": 174,
+     "mp": 5,
+     "min": 264,
      "g": 0,
      "pg": 0,
      "a": 0,
@@ -10444,14 +10434,14 @@
      "rc": 1,
      "xg": 0,
      "xa": 0.1,
-     "sh90": 0.5,
+     "sh90": 0.3,
      "sh": 1,
-     "kp": 1,
-     "tk": 2,
-     "int": 3,
-     "passPct": 86.8,
-     "accPass90": 57.9,
-     "rating": 6.15,
+     "kp": 2,
+     "tk": 5,
+     "int": 4,
+     "passPct": 85.2,
+     "accPass90": 64.8,
+     "rating": 6.42,
      "inferred": []
     }
    }
@@ -10576,10 +10566,10 @@
    },
    "phys": {
     "73": {
-     "km": 30.77,
+     "km": 37.47,
      "top": 33.03,
-     "min": 260,
-     "mp": 4
+     "min": 306,
+     "mp": 5
     }
    },
    "c": {
@@ -10604,8 +10594,8 @@
      "inferred": []
     },
     "73": {
-     "mp": 4,
-     "min": 259,
+     "mp": 5,
+     "min": 349,
      "g": 0,
      "pg": 0,
      "a": 1,
@@ -10616,11 +10606,11 @@
      "sh90": 0.3,
      "sh": 1,
      "kp": 8,
-     "tk": 7,
+     "tk": 8,
      "int": 4,
-     "passPct": 84.3,
-     "accPass90": 33.7,
-     "rating": 6.78,
+     "passPct": 83.6,
+     "accPass90": 30.2,
+     "rating": 6.76,
      "inferred": []
     }
    }
@@ -10793,17 +10783,16 @@
      "rc": 0,
      "xg": 0,
      "xa": 0,
-     "sh90": 0,
-     "sh": 0,
+     "sh90": null,
+     "sh": null,
      "kp": 0,
-     "tk": 4,
-     "int": 1,
-     "passPct": 70.6,
-     "accPass90": 24,
-     "rating": 6.37,
+     "tk": null,
+     "int": null,
+     "passPct": null,
+     "accPass90": null,
+     "rating": null,
      "inferred": [
       "xg",
-      "sh",
       "kp"
      ]
     }
@@ -10931,10 +10920,10 @@
    },
    "phys": {
     "73": {
-     "km": 33.05,
+     "km": 40.1,
      "top": 32.91,
-     "min": 270,
-     "mp": 4
+     "min": 316,
+     "mp": 5
     }
    },
    "c": {
@@ -10959,23 +10948,23 @@
      "inferred": []
     },
     "73": {
-     "mp": 4,
-     "min": 270,
+     "mp": 5,
+     "min": 337,
      "g": 0,
      "pg": 0,
      "a": 0,
      "yc": 0,
      "rc": 0,
      "xg": 0.1,
-     "xa": 0.1,
-     "sh90": 0.7,
+     "xa": 0.5,
+     "sh90": 0.5,
      "sh": 2,
-     "kp": 2,
-     "tk": 5,
-     "int": 3,
+     "kp": 3,
+     "tk": 7,
+     "int": 4,
      "passPct": 97.8,
-     "accPass90": 44.7,
-     "rating": 6.46,
+     "accPass90": 47.8,
+     "rating": 6.59,
      "inferred": []
     }
    }
@@ -11137,8 +11126,8 @@
      "inferred": []
     },
     "73": {
-     "mp": 2,
-     "min": 56,
+     "mp": 3,
+     "min": 79,
      "g": 0,
      "pg": 0,
      "a": 0,
@@ -11153,7 +11142,7 @@
      "int": 0,
      "passPct": null,
      "accPass90": null,
-     "rating": 6.68,
+     "rating": 6.55,
      "inferred": [
       "sh",
       "tk",
@@ -11202,10 +11191,10 @@
    },
    "phys": {
     "73": {
-     "km": 51.23,
+     "km": 58.4,
      "top": 34.01,
-     "min": 406,
-     "mp": 5
+     "min": 452,
+     "mp": 6
     }
    },
    "c": {
@@ -11230,23 +11219,23 @@
      "inferred": []
     },
     "73": {
-     "mp": 5,
-     "min": 406,
-     "g": 0,
+     "mp": 6,
+     "min": 490,
+     "g": 1,
      "pg": 0,
-     "a": 0,
+     "a": 1,
      "yc": 0,
      "rc": 0,
-     "xg": 0.1,
+     "xg": 1,
      "xa": 0.2,
-     "sh90": 0.7,
-     "sh": 3,
-     "kp": 4,
-     "tk": 4,
-     "int": 8,
-     "passPct": 89.6,
-     "accPass90": 55.6,
-     "rating": 6.95,
+     "sh90": 1.1,
+     "sh": 6,
+     "kp": 6,
+     "tk": 5,
+     "int": 10,
+     "passPct": 89.3,
+     "accPass90": 53.8,
+     "rating": 7.29,
      "inferred": []
     }
    }
@@ -11309,8 +11298,8 @@
      ]
     },
     "73": {
-     "mp": 2,
-     "min": 19,
+     "mp": 3,
+     "min": 25,
      "g": 0,
      "pg": 0,
      "a": 0,
@@ -11320,7 +11309,7 @@
      "xa": 0,
      "sh90": 0,
      "sh": 0,
-     "kp": 0,
+     "kp": 1,
      "tk": 0,
      "int": 0,
      "passPct": null,
@@ -11329,7 +11318,6 @@
      "inferred": [
       "xg",
       "sh",
-      "kp",
       "tk",
       "int"
      ]
@@ -11434,23 +11422,23 @@
      "inferred": []
     },
     "73": {
-     "mp": 4,
-     "min": 244,
+     "mp": 5,
+     "min": 267,
      "g": 1,
      "pg": 0,
      "a": 0,
      "yc": 0,
      "rc": 0,
      "xg": 0.8,
-     "xa": 0.6,
+     "xa": 0.8,
      "sh90": 3,
-     "sh": 8,
-     "kp": 3,
+     "sh": 9,
+     "kp": 4,
      "tk": 3,
      "int": 2,
-     "passPct": 85.7,
-     "accPass90": 33.2,
-     "rating": 6.94,
+     "passPct": 85.6,
+     "accPass90": 34,
+     "rating": 6.86,
      "inferred": []
     }
    }
@@ -11495,10 +11483,10 @@
    },
    "phys": {
     "73": {
-     "km": 38.81,
+     "km": 45.24,
      "top": 32.71,
-     "min": 337,
-     "mp": 5
+     "min": 383,
+     "mp": 6
     }
    },
    "c": {
@@ -11523,23 +11511,23 @@
      "inferred": []
     },
     "73": {
-     "mp": 5,
-     "min": 337,
+     "mp": 6,
+     "min": 427,
      "g": 4,
      "pg": 0,
      "a": 0,
      "yc": 1,
      "rc": 0,
-     "xg": 2.7,
-     "xa": 0.1,
-     "sh90": 2.9,
-     "sh": 11,
-     "kp": 1,
-     "tk": 1,
+     "xg": 2.8,
+     "xa": 0.3,
+     "sh90": 2.7,
+     "sh": 13,
+     "kp": 4,
+     "tk": 6,
      "int": 1,
-     "passPct": 84.8,
-     "accPass90": 20.8,
-     "rating": 7.11,
+     "passPct": 84.7,
+     "accPass90": 23.4,
+     "rating": 7.2,
      "inferred": []
     }
    }
@@ -11584,10 +11572,10 @@
    },
    "phys": {
     "73": {
-     "km": 40.63,
+     "km": 46.73,
      "top": 34.11,
-     "min": 347,
-     "mp": 5
+     "min": 393,
+     "mp": 6
     }
    },
    "c": {
@@ -11612,23 +11600,23 @@
      "inferred": []
     },
     "73": {
-     "mp": 5,
-     "min": 347,
+     "mp": 6,
+     "min": 414,
      "g": 1,
      "pg": 0,
-     "a": 3,
+     "a": 4,
      "yc": 1,
      "rc": 0,
-     "xg": 0.9,
-     "xa": 1.2,
-     "sh90": 2.6,
-     "sh": 10,
-     "kp": 6,
+     "xg": 1,
+     "xa": 1.5,
+     "sh90": 2.4,
+     "sh": 11,
+     "kp": 8,
      "tk": 2,
      "int": 1,
-     "passPct": 89.7,
-     "accPass90": 36.1,
-     "rating": 7.22,
+     "passPct": 90.2,
+     "accPass90": 35.9,
+     "rating": 7.37,
      "inferred": []
     }
    }
@@ -11703,17 +11691,16 @@
      "rc": 0,
      "xg": 0.2,
      "xa": 0,
-     "sh90": 0.7,
-     "sh": 1,
+     "sh90": null,
+     "sh": null,
      "kp": 0,
-     "tk": 7,
-     "int": 0,
-     "passPct": 78.9,
-     "accPass90": 20,
-     "rating": 6.59,
+     "tk": null,
+     "int": null,
+     "passPct": null,
+     "accPass90": null,
+     "rating": null,
      "inferred": [
-      "kp",
-      "int"
+      "kp"
      ]
     }
    }
@@ -11758,10 +11745,10 @@
    },
    "phys": {
     "73": {
-     "km": 29.69,
+     "km": 37.1,
      "top": 31.61,
-     "min": 255,
-     "mp": 4
+     "min": 301,
+     "mp": 5
     }
    },
    "c": {
@@ -11786,23 +11773,23 @@
      "inferred": []
     },
     "73": {
-     "mp": 4,
-     "min": 255,
-     "g": 1,
+     "mp": 5,
+     "min": 322,
+     "g": 2,
      "pg": 0,
      "a": 0,
      "yc": 0,
      "rc": 0,
-     "xg": 1.2,
+     "xg": 1.5,
      "xa": 0.3,
-     "sh90": 2.5,
-     "sh": 7,
+     "sh90": 2.8,
+     "sh": 10,
      "kp": 4,
-     "tk": 3,
+     "tk": 4,
      "int": 1,
-     "passPct": 80.4,
-     "accPass90": 13.1,
-     "rating": 6.7,
+     "passPct": 80.3,
+     "accPass90": 15.9,
+     "rating": 6.96,
      "inferred": []
     }
    }
@@ -11875,23 +11862,23 @@
      "inferred": []
     },
     "73": {
-     "mp": 4,
-     "min": 165,
+     "mp": 5,
+     "min": 188,
      "g": 1,
      "pg": 0,
      "a": 1,
      "yc": 0,
      "rc": 0,
-     "xg": 1,
+     "xg": 1.4,
      "xa": 0.4,
-     "sh90": 3.3,
-     "sh": 6,
+     "sh90": 3.8,
+     "sh": 8,
      "kp": 6,
      "tk": 1,
      "int": 2,
-     "passPct": 89.5,
-     "accPass90": 42,
-     "rating": 7.28,
+     "passPct": 88.7,
+     "accPass90": 41.2,
+     "rating": 7.16,
      "inferred": []
     }
    }
@@ -11927,10 +11914,10 @@
    },
    "phys": {
     "73": {
-     "km": 10.85,
-     "top": 28.47,
-     "min": 83,
-     "mp": 2
+     "km": 18.16,
+     "top": 30.5,
+     "min": 129,
+     "mp": 3
     }
    },
    "c": {
@@ -11955,25 +11942,24 @@
      "inferred": []
     },
     "73": {
-     "mp": 2,
-     "min": 83,
-     "g": 0,
+     "mp": 3,
+     "min": 173,
+     "g": 1,
      "pg": 0,
      "a": 0,
      "yc": 0,
      "rc": 0,
-     "xg": 0.4,
+     "xg": 1.2,
      "xa": 0,
-     "sh90": 0,
-     "sh": 0,
+     "sh90": 2.1,
+     "sh": 4,
      "kp": 0,
      "tk": 0,
      "int": 0,
-     "passPct": null,
-     "accPass90": null,
-     "rating": 6.1,
+     "passPct": 74.2,
+     "accPass90": 12,
+     "rating": 6.71,
      "inferred": [
-      "sh",
       "kp",
       "tk",
       "int"
