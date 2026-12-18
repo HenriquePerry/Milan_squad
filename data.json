@@ -3,7 +3,7 @@
   "team": "Milan",
   "teamId": 8564,
   "season": "2026/2027",
-  "collected": "2026-12-16",
+  "collected": "2026-12-18",
   "coach": "Ruben Amorim",
   "primary": "55",
   "minMinutesRadar": 300,
@@ -9574,13 +9574,6 @@
     "back": "Late December 2026"
    },
    {
-    "id": 604982,
-    "name": "Ruben Loftus-Cheek",
-    "type": "injury",
-    "reason": "Thigh injury",
-    "back": "Back in training"
-   },
-   {
     "id": 352879,
     "name": "Adrien Rabiot",
     "type": "injury",
@@ -10286,7 +10279,7 @@
    "num": 23,
    "dob": "1997-12-19",
    "nat": "England",
-   "roles": "CB / RB",
+   "roles": "CB / RB / RWB",
    "grp": "CB",
    "pct": [
     36,
@@ -11370,7 +11363,7 @@
    "num": 22,
    "dob": "2004-08-06",
    "nat": "Belgium",
-   "roles": "RW / RWB / LM / RM / LWB",
+   "roles": "RW / RWB / LWB / RM / LW",
    "grp": "AM",
    "pct": [
     89,
