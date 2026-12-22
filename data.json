@@ -3,7 +3,7 @@
   "team": "Milan",
   "teamId": 8564,
   "season": "2026/2027",
-  "collected": "2026-12-21",
+  "collected": "2026-12-22",
   "coach": "Ruben Amorim",
   "primary": "55",
   "minMinutesRadar": 300,
@@ -11370,7 +11370,7 @@
    "num": 22,
    "dob": "2004-08-06",
    "nat": "Belgium",
-   "roles": "RW / RWB / LM / RM / LWB",
+   "roles": "RW / RWB / LWB / RM / LW",
    "grp": "AM",
    "pct": [
     88,
