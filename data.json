@@ -3,7 +3,7 @@
   "team": "Milan",
   "teamId": 8564,
   "season": "2026/2027",
-  "collected": "2026-12-30",
+  "collected": "2027-01-01",
   "coach": "Ruben Amorim",
   "primary": "55",
   "minMinutesRadar": 300,
@@ -9585,7 +9585,7 @@
     "name": "Adrien Rabiot",
     "type": "injury",
     "reason": "Hamstring injury",
-    "back": "Doubtful"
+    "back": "Back in training"
    },
    {
     "id": 688300,
@@ -10286,7 +10286,7 @@
    "num": 23,
    "dob": "1997-12-19",
    "nat": "England",
-   "roles": "CB / RB",
+   "roles": "CB / RWB",
    "grp": "CB",
    "pct": [
     35,
@@ -11459,7 +11459,7 @@
    "num": 70,
    "dob": "2006-10-22",
    "nat": "Italy",
-   "roles": "AM / CM / ST",
+   "roles": "AM / CM",
    "grp": "AM",
    "pct": [
     99,
@@ -11808,7 +11808,7 @@
    "num": 11,
    "dob": "1998-09-18",
    "nat": "USA",
-   "roles": "ST / AM / LW",
+   "roles": "AM / ST / LW",
    "grp": "ST",
    "pct": [
     79,
